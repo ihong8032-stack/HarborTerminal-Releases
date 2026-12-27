@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="76" viewBox="0 0 278 76">
+  <title>Windows 11 다운로드 — x64  ·  ZIP  ·  TEST BUILD</title>
+  <rect x="1" y="1" width="276" height="74" rx="14" fill="#082849" stroke="#3085bf" stroke-width="2"/>
+  <circle cx="39" cy="38" r="22" fill="#83d5ff"/>
+  <path d="M39 26v16m-7-7 7 7 7-7m-18 8v5h22v-5" fill="none" stroke="#051d30" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <text x="76" y="34" fill="#fff" font-size="18" font-weight="700">Windows 11 다운로드</text>
+    <text x="76" y="55" fill="#83d5ff" font-size="13" font-weight="600" letter-spacing=".4">x64  ·  ZIP  ·  TEST BUILD</text>
+  </g>
+</svg>
