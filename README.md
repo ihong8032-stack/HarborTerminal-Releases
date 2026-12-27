@@ -8,17 +8,23 @@
 
 # HarborTerminal · 하버터미널
 
-| macOS · 로컬 터미널 실행 화면 | Windows 11 · SSH와 SFTP 화면 시안 |
+| macOS · SSH와 SFTP 실행 화면 | Windows 11 · SSH와 SFTP 화면 시안 |
 | :--- | :--- |
-| [![macOS에서 zsh 프롬프트와 하단 시스템 상태 표시줄이 보이는 화면](assets/macos-local-shell.png)](assets/macos-local-shell.png) | [![Windows 화면 시안에서 서버 목록, SSH 터미널, SFTP 파일 탐색기를 나란히 배치한 모습](assets/windows-workspace-preview.png)](assets/windows-workspace-preview.png) |
+| [![macOS에서 SSH 파일 목록과 SFTP 탐색기를 나란히 연 모습](assets/macos-workspace.png)](assets/macos-workspace.png) | [![Windows 화면 시안에서 서버 목록, SSH 터미널, SFTP 파일 탐색기를 나란히 배치한 모습](assets/windows-workspace-preview.png)](assets/windows-workspace-preview.png) |
 | **zsh와 SSH** 세션을 탭이나 분할 화면에서 사용하고 Finder와 원격 서버 사이에 파일을 전송합니다. | **PowerShell과 CMD**를 실행하고 SSH 터미널 옆에서 SFTP로 원격 파일을 탐색하고 전송합니다. |
 
-이미지를 클릭하면 크게 볼 수 있습니다. macOS는 0.2.79 테스트 빌드의 실행 화면입니다. Windows는 가상 데이터로 만든 디자인 시안이며 실제 앱 화면과 다를 수 있습니다.
+### 4분할 화면
+
+| macOS · SSH 세션 4개 | Windows 11 · SSH와 PowerShell 시안 |
+| :--- | :--- |
+| [![Web, API, Database, Worker 세션을 4분할로 표시한 macOS 실행 화면](assets/macos-split.png)](assets/macos-split.png) | [![SSH와 PowerShell을 두 개씩 연 Windows 4분할 시안](assets/windows-split-preview.png)](assets/windows-split-preview.png) |
+
+이미지를 클릭하면 크게 볼 수 있습니다. macOS는 임시 SSH 서버와 예시 데이터를 사용한 네이티브 테스트 빌드의 실행 화면입니다. Windows는 가상 데이터로 만든 화면 시안입니다. 실제 배포 버전과 다를 수 있습니다.
 
 <details>
-<summary>Windows 화면 시안 더 보기 · SSH와 PowerShell 4분할</summary>
+<summary>macOS 로컬 터미널 보기 · zsh</summary>
 
-[![왼쪽에 SSH 세션 두 개, 오른쪽에 PowerShell 세션 두 개가 열린 4분할 시안](assets/windows-split-preview.png)](assets/windows-split-preview.png)
+[![macOS 0.2.79 테스트 빌드의 로컬 터미널](assets/macos-local-shell.png)](assets/macos-local-shell.png)
 
 </details>
 
