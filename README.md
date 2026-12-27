@@ -1,3 +1,5 @@
+![HarborTerminal · SSH와 SFTP를 지원하는 macOS 공개판 및 Windows 미리보기](assets/HarborTerminal-Social.jpg)
+
 # HarborTerminal · 하버터미널
 
 로컬 셸과 SSH 세션을 탭이나 분할 화면에서 사용하고, SFTP로 파일과 폴더를 전송할 수 있는 터미널 앱입니다.
