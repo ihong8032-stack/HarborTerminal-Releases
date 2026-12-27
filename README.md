@@ -1,5 +1,11 @@
 ![HarborTerminal · SSH와 SFTP를 지원하는 macOS 공개판 및 Windows 미리보기](assets/HarborTerminal-Social.jpg)
 
+<p align="center">
+  <a href="https://github.com/ihong8032-stack/HarborTerminal-Releases/releases/download/v0.2.78/HarborTerminal-0.2.78-arm64-local-public.dmg"><img src="assets/download-macos.svg" width="278" alt="macOS 다운로드 · Apple Silicon · DMG"></a>
+  &nbsp;
+  <a href="https://github.com/ihong8032-stack/HarborTerminal-Releases/releases/download/windows-v0.1.0.1-test.1/HarborTerminal-0.1.0.1-Public-WithGuide-TestKit.zip"><img src="assets/download-windows.svg" width="278" alt="Windows 11 테스트 버전 다운로드 · x64 · ZIP"></a>
+</p>
+
 # HarborTerminal · 하버터미널
 
 로컬 셸과 SSH 세션을 탭이나 분할 화면에서 사용하고, SFTP로 파일과 폴더를 전송할 수 있는 터미널 앱입니다.
