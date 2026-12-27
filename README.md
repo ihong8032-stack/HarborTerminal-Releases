@@ -8,7 +8,19 @@
 
 # HarborTerminal · 하버터미널
 
-로컬 셸과 SSH 세션을 탭이나 분할 화면에서 사용하고, SFTP로 파일과 폴더를 전송할 수 있는 터미널 앱입니다.
+| macOS · 로컬 터미널 실행 화면 | Windows 11 · SSH와 SFTP 화면 시안 |
+| :--- | :--- |
+| [![macOS에서 zsh 프롬프트와 하단 시스템 상태 표시줄이 보이는 화면](assets/macos-local-shell.png)](assets/macos-local-shell.png) | [![Windows 화면 시안에서 서버 목록, SSH 터미널, SFTP 파일 탐색기를 나란히 배치한 모습](assets/windows-workspace-preview.png)](assets/windows-workspace-preview.png) |
+| **zsh와 SSH** 세션을 탭이나 분할 화면에서 사용하고 Finder와 원격 서버 사이에 파일을 전송합니다. | **PowerShell과 CMD**를 실행하고 SSH 터미널 옆에서 SFTP로 원격 파일을 탐색하고 전송합니다. |
+
+이미지를 클릭하면 크게 볼 수 있습니다. macOS는 0.2.79 테스트 빌드의 실행 화면입니다. Windows는 가상 데이터로 만든 디자인 시안이며 실제 앱 화면과 다를 수 있습니다.
+
+<details>
+<summary>Windows 화면 시안 더 보기 · SSH와 PowerShell 4분할</summary>
+
+[![왼쪽에 SSH 세션 두 개, 오른쪽에 PowerShell 세션 두 개가 열린 4분할 시안](assets/windows-split-preview.png)](assets/windows-split-preview.png)
+
+</details>
 
 ## 다운로드
 
